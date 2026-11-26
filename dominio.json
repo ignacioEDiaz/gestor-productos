@@ -1,0 +1,70 @@
+{
+  "idioma": "es",
+  "titulo": "Gestor de Productos",
+  "descripcion": "Una app para gestionar productos en inventario. Permite crear, editar, listar y eliminar registros con datos clave del producto.",
+  "repo": "gestor-productos",
+  "recurso": {
+    "nombre": "producto",
+    "plural": "productos",
+    "etiqueta": "Producto",
+    "etiqueta_plural": "Productos"
+  },
+  "campos": [
+    {
+      "nombre": "nombre",
+      "etiqueta": "Nombre",
+      "tipo": "texto",
+      "requerido": true
+    },
+    {
+      "nombre": "precio",
+      "etiqueta": "Precio",
+      "tipo": "numero",
+      "requerido": true
+    },
+    {
+      "nombre": "stock",
+      "etiqueta": "Stock",
+      "tipo": "numero",
+      "requerido": false
+    },
+    {
+      "nombre": "categoria",
+      "etiqueta": "Categoría",
+      "tipo": "opcion",
+      "requerido": false,
+      "opciones": [
+        "electrodomesticos",
+        "ropa",
+        "alimentos",
+        "libros"
+      ]
+    }
+  ],
+  "datos_ejemplo": [
+    {
+      "nombre": "laptop",
+      "precio": 12000,
+      "stock": 50,
+      "categoria": "electrodomesticos"
+    },
+    {
+      "nombre": "camisa",
+      "precio": 300,
+      "stock": 100,
+      "categoria": "ropa"
+    },
+    {
+      "nombre": "pan",
+      "precio": 50,
+      "stock": 200,
+      "categoria": "alimentos"
+    },
+    {
+      "nombre": "libro",
+      "precio": 200,
+      "stock": 30,
+      "categoria": "libros"
+    }
+  ]
+}
